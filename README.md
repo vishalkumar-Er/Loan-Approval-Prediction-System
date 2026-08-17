@@ -266,9 +266,9 @@ Through this project, the following concepts were implemented:
 
 # 👨‍💻 Author
 
-**Mitranjan Kumar**
+**Vishal Kumar**
 
-B.Tech CSE (Data Science)
+B.Tech CSE (AIML)
 
 Meerut Institute of Technology
 
